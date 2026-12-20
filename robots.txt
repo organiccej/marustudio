@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://organiccej.github.io/maru-studio/sitemap.xml
+Sitemap: https://organiccej.github.io/marustudio/sitemap.xml
